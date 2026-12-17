@@ -1,2 +1,3 @@
 # AdventPCB
-PCB design for Hack Club Advent 
+This is a PCB design for Hack Club Advent Day 3!
+Made with KiCad
